@@ -13,8 +13,8 @@ eval: true
 -- out/eval/stats --
 Leaks:  0
 Freed:  8
-Reused: 0
-Allocs: 8
+Reused: 1
+Allocs: 7
 Retain: 0
 
 Unifications: 8

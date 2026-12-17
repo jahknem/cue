@@ -45,9 +45,9 @@ fields: {
 }
 -- out/eval/stats --
 Leaks:  0
-Freed:  489
-Reused: 428
-Allocs: 61
+Freed:  341
+Reused: 282
+Allocs: 59
 Retain: 0
 
 Unifications: 119

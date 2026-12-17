@@ -65,9 +65,9 @@ undeclared: {
 }
 -- out/eval/stats --
 Leaks:  0
-Freed:  381
-Reused: 341
-Allocs: 40
+Freed:  308
+Reused: 271
+Allocs: 37
 Retain: 0
 
 Unifications: 137

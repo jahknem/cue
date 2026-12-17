@@ -200,10 +200,10 @@ graph TD
 	let INDEX = int
 }
 -- out/run-v3/t3/stats --
-Leaks:  3
+Leaks:  1
 Freed:  0
 Reused: 0
-Allocs: 3
+Allocs: 1
 Retain: 0
 
 Unifications: 1
@@ -214,14 +214,11 @@ ResolveDep:   2
 diff old new
 --- old
 +++ new
-@@ -1,9 +1,10 @@
--Leaks:  1
-+Leaks:  3
+@@ -2,8 +2,9 @@
  Freed:  0
  Reused: 0
--Allocs: 1
+ Allocs: 1
 -Retain: 1
-+Allocs: 3
 +Retain: 0
  
  Unifications: 1
@@ -596,10 +593,10 @@ Unifications: 0
 Conjuncts:    0
 Disjuncts:    0
 -- out/run-v3/stats/totals --
-Leaks:  3
+Leaks:  1
 Freed:  0
 Reused: 0
-Allocs: 3
+Allocs: 1
 Retain: 0
 
 Unifications: 1
@@ -610,14 +607,11 @@ ResolveDep:   12
 diff old new
 --- old
 +++ new
-@@ -1,9 +1,10 @@
--Leaks:  1
-+Leaks:  3
+@@ -2,8 +2,9 @@
  Freed:  0
  Reused: 0
--Allocs: 1
+ Allocs: 1
 -Retain: 1
-+Allocs: 3
 +Retain: 0
  
  Unifications: 1

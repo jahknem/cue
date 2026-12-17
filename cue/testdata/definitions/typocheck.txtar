@@ -1048,10 +1048,10 @@ closednessSiblingError: {
 	v: z: 1 @test(err, code=eval, contains="field not allowed", pos=[0:5])
 }
 -- out/eval/stats --
-Leaks:  30
-Freed:  1006
-Reused: 954
-Allocs: 82
+Leaks:  23
+Freed:  996
+Reused: 950
+Allocs: 69
 Retain: 0
 
 Unifications: 853

@@ -14,10 +14,10 @@ p: {for i in list.Range(0, 100, 1) {"k\(i)": _}}
 p: k0: 99 @test(eq, 99)
 p: k99: 99 @test(eq, 99)
 -- out/eval/stats --
-Leaks:  407
+Leaks:  11
 Freed:  203
-Reused: 0
-Allocs: 610
+Reused: 98
+Allocs: 116
 Retain: 0
 
 Unifications: 211

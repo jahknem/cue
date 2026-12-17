@@ -35,6 +35,33 @@ graph TD
 	stdout: "foo"
 	dep:    "task"
 }
+-- out/run-v3/t1/stats --
+Leaks:  0
+Freed:  9
+Reused: 1
+Allocs: 8
+Retain: 0
+
+Unifications: 9
+Conjuncts:    15
+Disjuncts:    0
+ResolveDep:   2
+
+NumCloseIDs: 1
+-- diff/-out/run-v3/t1/stats<==>+out/run/t1/stats --
+diff old new
+--- old
++++ new
+@@ -1,7 +1,7 @@
+ Leaks:  0
+ Freed:  9
+-Reused: 0
+-Allocs: 9
++Reused: 1
++Allocs: 8
+ Retain: 0
+ 
+ Unifications: 9
 -- out/run/t1/stats --
 Leaks:  0
 Freed:  9
@@ -64,6 +91,33 @@ graph TD
 	}
 	stdout: "foo"
 }
+-- out/run-v3/t2/stats --
+Leaks:  0
+Freed:  10
+Reused: 10
+Allocs: 0
+Retain: 0
+
+Unifications: 10
+Conjuncts:    19
+Disjuncts:    0
+ResolveDep:   1
+
+NumCloseIDs: 1
+-- diff/-out/run-v3/t2/stats<==>+out/run/t2/stats --
+diff old new
+--- old
++++ new
+@@ -1,7 +1,7 @@
+ Leaks:  0
+ Freed:  10
+-Reused: 9
+-Allocs: 1
++Reused: 10
++Allocs: 0
+ Retain: 0
+ 
+ Unifications: 10
 -- out/run/t2/stats --
 Leaks:  0
 Freed:  10
@@ -77,6 +131,33 @@ Disjuncts:    0
 ResolveDep:   1
 
 NumCloseIDs: 1
+-- out/run-v3/stats/totals --
+Leaks:  0
+Freed:  19
+Reused: 11
+Allocs: 8
+Retain: 0
+
+Unifications: 19
+Conjuncts:    34
+Disjuncts:    0
+ResolveDep:   3
+
+NumCloseIDs: 2
+-- diff/-out/run-v3/stats/totals<==>+out/run/stats/totals --
+diff old new
+--- old
++++ new
+@@ -1,7 +1,7 @@
+ Leaks:  0
+ Freed:  19
+-Reused: 9
+-Allocs: 10
++Reused: 11
++Allocs: 8
+ Retain: 0
+ 
+ Unifications: 19
 -- out/run/stats/totals --
 Leaks:  0
 Freed:  19

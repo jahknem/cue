@@ -60,9 +60,9 @@ graph TD
 }
 -- out/run-v3/t1/stats --
 Leaks:  2
-Freed:  821
-Reused: 774
-Allocs: 49
+Freed:  781
+Reused: 747
+Allocs: 36
 Retain: 0
 
 Unifications: 521
@@ -90,9 +90,9 @@ diff old new
 -
 -NumCloseIDs: 72
 +Leaks:  2
-+Freed:  821
-+Reused: 774
-+Allocs: 49
++Freed:  781
++Reused: 747
++Allocs: 36
 +Retain: 0
 +
 +Unifications: 521
@@ -117,9 +117,9 @@ Disjuncts:    25826
 NumCloseIDs: 72
 -- out/run-v3/stats/totals --
 Leaks:  2
-Freed:  821
-Reused: 774
-Allocs: 49
+Freed:  781
+Reused: 747
+Allocs: 36
 Retain: 0
 
 Unifications: 521
@@ -147,9 +147,9 @@ diff old new
 -
 -NumCloseIDs: 72
 +Leaks:  2
-+Freed:  821
-+Reused: 774
-+Allocs: 49
++Freed:  781
++Reused: 747
++Allocs: 36
 +Retain: 0
 +
 +Unifications: 521

@@ -548,9 +548,9 @@ kindConflict: {
 }
 -- out/eval/stats --
 Leaks:  129
-Freed:  870
-Reused: 842
-Allocs: 157
+Freed:  816
+Reused: 789
+Allocs: 156
 Retain: 0
 
 Unifications: 917

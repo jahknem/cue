@@ -515,8 +515,8 @@ issue3474.topValidator.failType.A: invalid value {C:1} (does not satisfy matchN)
 issue3474.topValidator.failType.A: v2 reports "conflicting values >10 and {C:1}" (number and struct order), v3 reports "{C:1} and >10" (struct and number order).
 -- out/eval/stats --
 Leaks:  32
-Freed:  320
-Reused: 288
+Freed:  314
+Reused: 282
 Allocs: 64
 Retain: 0
 

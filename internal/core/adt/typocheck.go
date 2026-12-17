@@ -1223,8 +1223,20 @@ outer2:
 	}
 
 	for _, wa := range w.Arcs {
+		if wa.state == nil {
+			continue // not evaluated; see [Vertex.insertConjunct]
+		}
 		if va := v.lookupRaw(nv.ctx, wa.Label); va != nil {
-			mergeCloseInfo(va.state, wa.state)
+			// getBareState returns nil for a finalized arc even if it still
+			// has a state, so use that state first. An arc of v without a
+			// state was not evaluated yet; see [Vertex.insertConjunct].
+			vs := va.state
+			if vs == nil {
+				vs = va.getBareState(nv.ctx)
+			}
+			if vs != nil {
+				mergeCloseInfo(vs, wa.state)
+			}
 		}
 	}
 }

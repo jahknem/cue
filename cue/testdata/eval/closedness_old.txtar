@@ -817,8 +817,8 @@ indirect: {
 -- out/eval/stats --
 Leaks:  0
 Freed:  682
-Reused: 649
-Allocs: 33
+Reused: 652
+Allocs: 30
 Retain: 0
 
 Unifications: 682

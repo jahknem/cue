@@ -24,9 +24,9 @@ bound: use(cb)
 instances: (func(f: #H.t) -> int) & (func(f: #K.t) -> int: 1)
 -- out/eval/stats --
 Leaks:  24
-Freed:  594
-Reused: 555
-Allocs: 63
+Freed:  576
+Reused: 543
+Allocs: 57
 Retain: 0
 
 Unifications: 576

@@ -341,8 +341,8 @@ other: 1
 -- out/eval/stats --
 Leaks:  10
 Freed:  173
-Reused: 136
-Allocs: 47
+Reused: 139
+Allocs: 44
 Retain: 0
 
 Unifications: 173

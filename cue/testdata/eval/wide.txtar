@@ -307,9 +307,9 @@ data.noMatch: invalid value {f0:0,f1:1,f2:2,f3:3,f4:4,f5:5,f6:6,f7:7,f8:8,f9:9,f
     ./in.cue:243:24
 -- out/eval/stats --
 Leaks:  78
-Freed:  8339
-Reused: 7735
-Allocs: 682
+Freed:  7972
+Reused: 7375
+Allocs: 675
 Retain: 0
 
 Unifications: 4708

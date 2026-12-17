@@ -88,9 +88,9 @@ t2.d: conflicting values {a:{a:(2|1)}} and 2 (mismatched types struct and int):
     ./issue3437.cue:5:2
 -- out/eval/stats --
 Leaks:  2
-Freed:  3032
-Reused: 774
-Allocs: 2260
+Freed:  2972
+Reused: 715
+Allocs: 2259
 Retain: 0
 
 Unifications: 1120

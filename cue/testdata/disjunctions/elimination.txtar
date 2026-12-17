@@ -1386,9 +1386,9 @@ issue2685: {
     ./in.cue:461:20
 -- out/eval/stats --
 Leaks:  32
-Freed:  3085
-Reused: 2977
-Allocs: 140
+Freed:  3038
+Reused: 2938
+Allocs: 132
 Retain: 0
 
 Unifications: 880

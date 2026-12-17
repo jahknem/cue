@@ -572,10 +572,10 @@ an "undefined field: objects" error. The comprehension cycle is handled by
 dependency tracking rather than field pushdown, so the inner for-clause
 yields zero values and `objects` remains an empty struct.
 -- out/eval/stats --
-Leaks:  101
-Freed:  308
+Leaks:  73
+Freed:  304
 Reused: 274
-Allocs: 135
+Allocs: 103
 Retain: 0
 
 Unifications: 366

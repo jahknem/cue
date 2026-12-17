@@ -277,6 +277,9 @@ func (ctx *overlayContext) cloneVertex(x *Vertex) *Vertex {
 	v := &Vertex{}
 	*v = *x
 	ctx.vertexMap.set(x, v)
+	if v.lazyState {
+		v.pendingDisjunct = true // as cloneNodeContext sets isDisjunct
+	}
 
 	v.Conjuncts = slices.Clip(v.Conjuncts)
 	v.arcIndex = nil // v gets its own arcs below

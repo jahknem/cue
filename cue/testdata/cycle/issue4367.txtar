@@ -105,10 +105,10 @@ objects: hashed: [ID=string]: {kind: "hashed", ...}
 objects: plain: a: spec: ref:        objects.hashed.b.metadata.name
 objects: hashed: b: data: foo:       "bar"
 -- out/eval/stats --
-Leaks:  65
-Freed:  169
-Reused: 145
-Allocs: 89
+Leaks:  45
+Freed:  161
+Reused: 141
+Allocs: 65
 Retain: 0
 
 Unifications: 193

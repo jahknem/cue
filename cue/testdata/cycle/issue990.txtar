@@ -188,10 +188,10 @@ out: #sub & {#p: _test.s1}
 	}
 })
 -- out/eval/stats --
-Leaks:  80
+Leaks:  79
 Freed:  433
 Reused: 368
-Allocs: 145
+Allocs: 144
 Retain: 0
 
 Unifications: 214

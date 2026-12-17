@@ -173,9 +173,9 @@ issue1708.k30: evaluates to 30 in v2 but errors (incomplete: undefined field: ou
 issue1708 error positions differ between v2 and v3.
 -- out/eval/stats --
 Leaks:  1
-Freed:  228
-Reused: 197
-Allocs: 32
+Freed:  218
+Reused: 190
+Allocs: 29
 Retain: 0
 
 Unifications: 143

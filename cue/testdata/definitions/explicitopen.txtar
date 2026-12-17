@@ -949,9 +949,9 @@ f9: combinenew.f9.ok is in error because two f9 declarations conflict.
 Structure sharing: NewOpen2: ~(#A), combinenew.f4.ok ~(NewClosed1), combinenew.f18.ok ~(NewClosed1).
 -- out/eval/stats --
 Leaks:  2
-Freed:  1151
-Reused: 1059
-Allocs: 94
+Freed:  1145
+Reused: 1063
+Allocs: 84
 Retain: 0
 
 Unifications: 990

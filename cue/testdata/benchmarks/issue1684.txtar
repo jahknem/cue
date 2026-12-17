@@ -56,9 +56,9 @@ nestedClosed: passing: {
 } @test(eq, {D: {id: {}} | {id: {}} | {}})
 -- out/eval/stats --
 Leaks:  430
-Freed:  1566
-Reused: 1450
-Allocs: 546
+Freed:  1458
+Reused: 1345
+Allocs: 543
 Retain: 0
 
 Unifications: 173

@@ -5,8 +5,8 @@ raw: true
 -- out/eval/stats --
 Leaks:  0
 Freed:  7
-Reused: 0
-Allocs: 7
+Reused: 1
+Allocs: 6
 Retain: 0
 
 Unifications: 3

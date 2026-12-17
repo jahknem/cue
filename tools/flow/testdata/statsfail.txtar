@@ -26,10 +26,10 @@ graph TD
 	text:   "03"
 }
 -- out/run-v3/t1/stats --
-Leaks:  3
+Leaks:  2
 Freed:  18
-Reused: 6
-Allocs: 15
+Reused: 9
+Allocs: 11
 Retain: 0
 
 Unifications: 18
@@ -52,10 +52,10 @@ diff old new
 -Unifications: 27
 -Conjuncts:    38
 -Disjuncts:    41
-+Leaks:  3
++Leaks:  2
 +Freed:  18
-+Reused: 6
-+Allocs: 15
++Reused: 9
++Allocs: 11
 +Retain: 0
 +
 +Unifications: 18
@@ -75,10 +75,10 @@ Unifications: 27
 Conjuncts:    38
 Disjuncts:    41
 -- out/run-v3/stats/totals --
-Leaks:  3
+Leaks:  2
 Freed:  18
-Reused: 6
-Allocs: 15
+Reused: 9
+Allocs: 11
 Retain: 0
 
 Unifications: 18
@@ -101,10 +101,10 @@ diff old new
 -Unifications: 27
 -Conjuncts:    38
 -Disjuncts:    41
-+Leaks:  3
++Leaks:  2
 +Freed:  18
-+Reused: 6
-+Allocs: 15
++Reused: 9
++Allocs: 11
 +Retain: 0
 +
 +Unifications: 18

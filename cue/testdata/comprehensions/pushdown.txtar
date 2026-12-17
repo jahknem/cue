@@ -2403,9 +2403,9 @@ issue3729.withoutDisjunctionWithEmbed, withEmbed.incomplete: v3 leaks the embedd
 embed.fail1/fail4: errors have different position annotations in v3 vs v2.
 -- out/eval/stats --
 Leaks:  54
-Freed:  1487
-Reused: 1412
-Allocs: 129
+Freed:  1477
+Reused: 1414
+Allocs: 117
 Retain: 0
 
 Unifications: 1421

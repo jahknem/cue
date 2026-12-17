@@ -596,9 +596,9 @@ twoDisjunctions.d: field not allowed:
     ./in.cue:491:10
 -- out/eval/stats --
 Leaks:  44
-Freed:  1488
-Reused: 1364
-Allocs: 168
+Freed:  1470
+Reused: 1347
+Allocs: 167
 Retain: 0
 
 Unifications: 576

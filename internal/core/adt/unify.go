@@ -59,6 +59,9 @@ func (v *Vertex) getBareState(c *OpContext) *nodeContext {
 	if v.state == nil {
 		v.state = c.newNodeContext(v)
 		v.state.initBare()
+		v.state.hasNonCyclic = v.pendingNonCyclic
+		v.state.isDisjunct = v.state.isDisjunct || v.pendingDisjunct
+		v.lazyState, v.pendingNonCyclic, v.pendingDisjunct = false, false, false
 	}
 
 	// TODO: see if we can get rid of ref counting: the recursive nature of
@@ -81,10 +84,42 @@ func (n *nodeContext) initBare() {
 	if v.Parent != nil && v.Parent.state != nil {
 		v.state.depth = v.Parent.state.depth + 1
 		n.blockOn(allAncestorsProcessed)
+	} else if v.lazyState {
+		// The state of the parent was freed after conjuncts were inserted
+		// into v, so derive the depth v would have had then.
+		v.state.depth = lazyDepth(v)
+		if v.Parent != nil {
+			n.blockOn(allAncestorsProcessed)
+		}
 	}
 
 	n.blockOn(scalarKnown | arcTypeKnown)
 
+	// A deferred arc was closed at its first insertion, as the closedness of
+	// its parent may change before v is evaluated; see [Vertex.insertConjunct].
+	if !v.lazyState {
+		v.initClosedRecursive()
+	}
+}
+
+// lazyDepth returns the depth of v relative to its nearest ancestor that still
+// has a state, or to its root. As a state has the depth of its parent's state
+// plus one, this approximates the depth v would have had with a state
+// allocated when its first conjunct was inserted. It differs if an ancestor's
+// state was freed and allocated again in between, as that restarts its depth.
+func lazyDepth(v *Vertex) int32 {
+	var d int32
+	for p := v.Parent; p != nil; p = p.Parent {
+		d++
+		if p.state != nil {
+			return p.state.depth + d
+		}
+	}
+	return d
+}
+
+// initClosedRecursive closes v if it is a definition or its parent is closed.
+func (v *Vertex) initClosedRecursive() {
 	if v.Label.IsDef() {
 		v.ClosedRecursive = true
 	}

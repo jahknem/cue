@@ -326,10 +326,10 @@ out.items.items: structural cycle:
     ./review.cue:41:45
     ./review.cue:41:33
 -- out/eval/stats --
-Leaks:  45
-Freed:  904
-Reused: 866
-Allocs: 83
+Leaks:  44
+Freed:  764
+Reused: 730
+Allocs: 78
 Retain: 0
 
 Unifications: 558

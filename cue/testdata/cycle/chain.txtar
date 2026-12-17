@@ -501,9 +501,9 @@ but succeeds in v3. issue2052.reduced.t1 and t2 show structure sharing
 (funcs."0" shared with A) in v3 where v2 expanded the struct.
 -- out/eval/stats --
 Leaks:  5
-Freed:  3048
-Reused: 2982
-Allocs: 71
+Freed:  2968
+Reused: 2908
+Allocs: 65
 Retain: 0
 
 Unifications: 890

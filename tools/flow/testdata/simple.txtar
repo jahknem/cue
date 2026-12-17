@@ -78,8 +78,8 @@ graph TD
 -- out/run-v3/t1/stats --
 Leaks:  0
 Freed:  14
-Reused: 5
-Allocs: 9
+Reused: 6
+Allocs: 8
 Retain: 0
 
 Unifications: 14
@@ -98,8 +98,8 @@ diff old new
 -Reused: 12
 -Allocs: 5
 +Freed:  14
-+Reused: 5
-+Allocs: 9
++Reused: 6
++Allocs: 8
  Retain: 0
  
 -Unifications: 17
@@ -199,8 +199,8 @@ Disjuncts:    0
 -- out/run-v3/stats/totals --
 Leaks:  0
 Freed:  28
-Reused: 19
-Allocs: 9
+Reused: 20
+Allocs: 8
 Retain: 0
 
 Unifications: 28
@@ -219,8 +219,8 @@ diff old new
 -Reused: 29
 -Allocs: 5
 +Freed:  28
-+Reused: 19
-+Allocs: 9
++Reused: 20
++Allocs: 8
  Retain: 0
  
 -Unifications: 34

@@ -29,10 +29,10 @@ graph TD
 	out: string
 }
 -- out/run-v3/t1/stats --
-Leaks:  3
+Leaks:  2
 Freed:  9
-Reused: 3
-Allocs: 9
+Reused: 4
+Allocs: 7
 Retain: 0
 
 Unifications: 11
@@ -42,10 +42,10 @@ ResolveDep:   2
 
 NumCloseIDs: 1
 -- out/run-v3/stats/totals --
-Leaks:  3
+Leaks:  2
 Freed:  9
-Reused: 3
-Allocs: 9
+Reused: 4
+Allocs: 7
 Retain: 0
 
 Unifications: 11

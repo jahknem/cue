@@ -1064,10 +1064,10 @@ invalid default for parameter a: invalid value 9 (out of bound <5):
     ./in.cue:857:29
     ./in.cue:857:50
 -- out/eval/stats --
-Leaks:  94
-Freed:  1737
-Reused: 1685
-Allocs: 146
+Leaks:  91
+Freed:  1729
+Reused: 1689
+Allocs: 131
 Retain: 0
 
 Unifications: 1476

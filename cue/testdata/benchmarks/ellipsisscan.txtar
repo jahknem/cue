@@ -87,10 +87,10 @@ _eachOpenCheck299: eachOpenRoles.role299.id @test(eq, 299)
 [incomplete] #EachOpenFilter.out: cannot range over #src (incomplete type _):
     ./filter.cue:35:15
 -- out/eval/stats --
-Leaks:  2709
+Leaks:  909
 Freed:  6018
-Reused: 5702
-Allocs: 3025
+Reused: 5706
+Allocs: 1221
 Retain: 0
 
 Unifications: 6924

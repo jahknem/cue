@@ -19,8 +19,8 @@ noOpt: true
 -- out/eval/stats --
 Leaks:  0
 Freed:  16
-Reused: 5
-Allocs: 11
+Reused: 8
+Allocs: 8
 Retain: 0
 
 Unifications: 16

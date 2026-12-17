@@ -802,9 +802,9 @@ selfComprehension: siblingOnY: {
 }
 -- out/eval/stats --
 Leaks:  8
-Freed:  885
-Reused: 832
-Allocs: 61
+Freed:  847
+Reused: 808
+Allocs: 47
 Retain: 0
 
 Unifications: 539

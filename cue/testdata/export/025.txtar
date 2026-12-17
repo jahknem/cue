@@ -14,8 +14,8 @@ eval: true
 }
 -- out/eval/stats --
 Leaks:  0
-Freed:  8
-Reused: 2
+Freed:  7
+Reused: 1
 Allocs: 6
 Retain: 0
 

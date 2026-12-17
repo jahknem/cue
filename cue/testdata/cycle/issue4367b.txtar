@@ -79,10 +79,10 @@ checkName: OUT.IMPORTS[0].objects.plain.b.metadata.name @test(eq, "sub-HASHED")
     ./main.cue:9:17
     ./main.cue:8:5
 -- out/eval/stats --
-Leaks:  59
+Leaks:  48
 Freed:  110
-Reused: 88
-Allocs: 81
+Reused: 93
+Allocs: 65
 Retain: 0
 
 Unifications: 153

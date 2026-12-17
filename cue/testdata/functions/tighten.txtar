@@ -1915,9 +1915,9 @@ admission.rxC: invalid value "c" (out of bound =~"b"):
     ./in.cue:1310:21
 -- out/eval/stats --
 Leaks:  229
-Freed:  3573
-Reused: 3291
-Allocs: 511
+Freed:  3515
+Reused: 3242
+Allocs: 502
 Retain: 0
 
 Unifications: 3488

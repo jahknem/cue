@@ -324,6 +324,12 @@ type Vertex struct {
 	// The debug printer, for instance, takes extra care not to print in a loop.
 	IsShared bool
 
+	// lazyState indicates that conjuncts were inserted before v had a
+	// nodeContext, pendingNonCyclic that one of them is non-cyclic, and
+	// pendingDisjunct that v is an arc of a disjunct; see
+	// [Vertex.insertConjunct].
+	lazyState, pendingNonCyclic, pendingDisjunct bool
+
 	// ArcType indicates the level of optionality of this arc.
 	ArcType ArcType
 

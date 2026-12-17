@@ -320,6 +320,41 @@ func allowedInClosed(f Feature) bool {
 
 // insertConjunct inserts conjunct c into v.
 func (v *Vertex) insertConjunct(ctx *OpContext, c Conjunct, id CloseInfo, mode ArcType, check, checkClosed bool) (pos int, added bool) {
+	if v.IsDone() {
+		return 0, false
+	}
+
+	var c2 Conjunct
+	pos = -1
+	if check {
+		pos, c2 = findConjunct(ctx, v.Conjuncts, c)
+	}
+
+	// Do not allocate a nodeContext for an arc that has not been evaluated
+	// yet: many arcs, such as the fields of a let that is only partially
+	// used, never are. getBareState picks up pendingNonCyclic and
+	// pendingDisjunct, as the state of the parent may be gone by then. A
+	// duplicate conjunct needs the nodeContext to record a replacement. An
+	// arc whose parent has no state is not deferred, as its depth could not
+	// be derived later; see [lazyDepth].
+	if p := v.Parent; pos == -1 && v.state == nil && v.status == unprocessed &&
+		!v.IsFinal() && (p == nil || p.state != nil) {
+		if !v.lazyState {
+			v.lazyState = true
+			v.initClosedRecursive()
+			if p != nil {
+				v.pendingDisjunct = p.state.isDisjunct
+			}
+		}
+		switch id.CycleType {
+		case NoCycle, IsOptional:
+			v.pendingNonCyclic = true
+		}
+		v.updateArcType(mode)
+		v.addConjunctUnchecked(c)
+		return len(v.Conjuncts) - 1, true
+	}
+
 	n := v.getBareState(ctx)
 	if n == nil {
 		return 0, false
@@ -329,12 +364,6 @@ func (v *Vertex) insertConjunct(ctx *OpContext, c Conjunct, id CloseInfo, mode A
 
 	v.updateArcType(mode)
 
-	var c2 Conjunct
-	pos = -1
-	if check {
-		pos, c2 = findConjunct(ctx, v.Conjuncts, c)
-
-	}
 	if pos == -1 {
 		pos = len(v.Conjuncts)
 		v.addConjunctUnchecked(c)

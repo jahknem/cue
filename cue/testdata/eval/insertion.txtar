@@ -125,8 +125,8 @@ embeddedFunctionalExpr: {
 -- out/eval/stats --
 Leaks:  0
 Freed:  67
-Reused: 45
-Allocs: 22
+Reused: 51
+Allocs: 16
 Retain: 0
 
 Unifications: 63

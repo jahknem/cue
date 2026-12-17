@@ -148,10 +148,10 @@ value0: Only: [{UseSectionName: true}]
     ./x.cue:116:5
     ./x.cue:114:18
 -- out/eval/stats --
-Leaks:  313
-Freed:  1764
-Reused: 1703
-Allocs: 374
+Leaks:  296
+Freed:  1481
+Reused: 1425
+Allocs: 352
 Retain: 0
 
 Unifications: 362

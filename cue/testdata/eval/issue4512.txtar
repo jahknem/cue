@@ -165,9 +165,9 @@ union: {
 unionLeaf: union.tasks.n4.deps[0].deps[0].deps[0].deps[0].cmd @test(eq, "x")
 -- out/eval/stats --
 Leaks:  31
-Freed:  2445
-Reused: 2230
-Allocs: 246
+Freed:  2355
+Reused: 2143
+Allocs: 243
 Retain: 0
 
 Unifications: 847

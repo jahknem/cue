@@ -321,9 +321,9 @@ embeddedDisjunction.conjunction.t2.z: field not allowed:
     ./in.cue:247:21
 -- out/eval/stats --
 Leaks:  4
-Freed:  409
-Reused: 366
-Allocs: 47
+Freed:  407
+Reused: 371
+Allocs: 40
 Retain: 0
 
 Unifications: 354

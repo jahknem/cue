@@ -31,8 +31,8 @@ root_3: root
 -- out/eval/stats --
 Leaks:  3
 Freed:  63
-Reused: 40
-Allocs: 26
+Reused: 49
+Allocs: 17
 Retain: 0
 
 Unifications: 45
